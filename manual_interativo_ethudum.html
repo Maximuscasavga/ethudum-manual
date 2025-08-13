@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Manual Interativo - Configuração Ethudum</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        #header { background-color: #f0f0f0; padding: 20px; text-align: center; }
+        #nav { background-color: #e0e0e0; padding: 10px; }
+        #nav ul { list-style-type: none; padding: 0; }
+        #nav li { display: inline; margin-right: 15px; }
+        section { padding: 20px; border-bottom: 1px solid #ccc; }
+        h2 { color: #333; }
+        h3 { margin-top: 10px; }
+        code { background-color: #f9f9f9; padding: 2px 4px; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <div id="header">
+        <h1>Manual Interativo - Configuração Ethudum</h1>
+        <p>Documentação técnica detalhada dos parâmetros de configuração do projeto Ethudum</p>
+    </div>
+    <div id="nav">
+        <p><strong>Navegação:</strong></p>
+        <ul>
+            <li><a href="#staking">Staking</a></li>
+            <li><a href="#rede">Rede Ethereum</a></li>
+            <li><a href="#carteiras">Carteiras</a></li>
+            <li><a href="#interface">Interface do Usuário</a></li>
+            <li><a href="#seguranca">Segurança</a></li>
+            <li><a href="#investimento">Investimento</a></li>
+        </ul>
+    </div>
+<section id="staking">
+<h2>Staking</h2>
+<h3>stakingEnabled</h3>
+<p><strong>Tipo:</strong> boolean</p>
+<p><strong>Descrição:</strong> Ativa ou desativa o recurso de staking.</p>
+<p><strong>Exemplo:</strong> <code>true</code></p>
+<h3>minimumStake</h3>
+<p><strong>Tipo:</strong> number</p>
+<p><strong>Descrição:</strong> Valor mínimo exigido para participar do staking.</p>
+<p><strong>Exemplo:</strong> <code>1.5</code></p>
+<h3>lockPeriodDays</h3>
+<p><strong>Tipo:</strong> integer</p>
+<p><strong>Descrição:</strong> Número de dias em que os fundos ficam bloqueados.</p>
+<p><strong>Exemplo:</strong> <code>30</code></p>
+<h3>rewardRate</h3>
+<p><strong>Tipo:</strong> float</p>
+<p><strong>Descrição:</strong> Taxa de recompensa anual para staking.</p>
+<p><strong>Exemplo:</strong> <code>0.12</code></p>
+</section>
+<section id="rede">
+<h2>Rede</h2>
+<h3>networkName</h3>
+<p><strong>Tipo:</strong> string</p>
+<p><strong>Descrição:</strong> Nome da rede Ethereum utilizada.</p>
+<p><strong>Exemplo:</strong> <code>"mainnet"</code></p>
+<h3>chainId</h3>
+<p><strong>Tipo:</strong> integer</p>
+<p><strong>Descrição:</strong> Identificador da rede Ethereum.</p>
+<p><strong>Exemplo:</strong> <code>1</code></p>
+<h3>rpcUrl</h3>
+<p><strong>Tipo:</strong> string</p>
+<p><strong>Descrição:</strong> URL do nó RPC para conexão com a rede.</p>
+<p><strong>Exemplo:</strong> <code>"https://mainnet.infura.io/v3/abc123"</code></p>
+</section>
+<section id="carteiras">
+<h2>Carteiras</h2>
+<h3>supportedWallets</h3>
+<p><strong>Tipo:</strong> array</p>
+<p><strong>Descrição:</strong> Lista de carteiras compatíveis com o sistema.</p>
+<p><strong>Exemplo:</strong> <code>["MetaMask", "WalletConnect"]</code></p>
+</section>
+<section id="interface">
+<h2>Interface</h2>
+<h3>theme</h3>
+<p><strong>Tipo:</strong> string</p>
+<p><strong>Descrição:</strong> Tema visual da interface do usuário.</p>
+<p><strong>Exemplo:</strong> <code>"dark"</code></p>
+<h3>language</h3>
+<p><strong>Tipo:</strong> string</p>
+<p><strong>Descrição:</strong> Idioma padrão da interface.</p>
+<p><strong>Exemplo:</strong> <code>"pt-BR"</code></p>
+</section>
+<section id="seguranca">
+<h2>Seguranca</h2>
+<h3>enable2FA</h3>
+<p><strong>Tipo:</strong> boolean</p>
+<p><strong>Descrição:</strong> Ativa autenticação de dois fatores.</p>
+<p><strong>Exemplo:</strong> <code>true</code></p>
+<h3>sessionTimeoutMinutes</h3>
+<p><strong>Tipo:</strong> integer</p>
+<p><strong>Descrição:</strong> Tempo de expiração da sessão em minutos.</p>
+<p><strong>Exemplo:</strong> <code>15</code></p>
+</section>
+<section id="investimento">
+<h2>Investimento</h2>
+<h3>analysisEnabled</h3>
+<p><strong>Tipo:</strong> boolean</p>
+<p><strong>Descrição:</strong> Ativa análise de investimento.</p>
+<p><strong>Exemplo:</strong> <code>true</code></p>
+<h3>coverageLevel</h3>
+<p><strong>Tipo:</strong> string</p>
+<p><strong>Descrição:</strong> Nível de cobertura de risco.</p>
+<p><strong>Exemplo:</strong> <code>"high"</code></p>
+<h3>partialWithdrawalAllowed</h3>
+<p><strong>Tipo:</strong> boolean</p>
+<p><strong>Descrição:</strong> Permite retirada parcial de fundos.</p>
+<p><strong>Exemplo:</strong> <code>true</code></p>
+<h3>withdrawalPercentage</h3>
+<p><strong>Tipo:</strong> float</p>
+<p><strong>Descrição:</strong> Porcentagem máxima permitida para retirada parcial.</p>
+<p><strong>Exemplo:</strong> <code>0.25</code></p>
+</section>
+</body>
+</html>
